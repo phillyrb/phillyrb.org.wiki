@@ -1,1 +1,0 @@
-Post your talk idea. If you like a talk, +1 by adding to the vote. 
